@@ -35,9 +35,217 @@ quit
  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
-Not a valid piece type.
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2♟□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Place White Pawn at a2
 You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□□□□□□□
+2♟□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Pawn at a3
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□□□□□□□
+2♟□♟□□□□□
+1□□□□□□□□
+ abcdefgh
+Place White Pawn at c2
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟□□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Pawn at c3
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Knight at d2
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+Place White King at a1
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□♔□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+Place Black King at g6
+You are currently in Setup state: 
+Exited setup mode and saved board!
+You are currently in Menu state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□♔□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+Stalemate!
+You are currently in Menu state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Entered setup mode.
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2♟□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Place White Pawn at a2
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□□□□□□□
+2♟□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Pawn at a3
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□□□□□□□
+2♟□♟□□□□□
+1□□□□□□□□
+ abcdefgh
+Place White Pawn at c2
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟□□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Pawn at c3
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1□□□□□□□□
+ abcdefgh
+Place Black Knight at d2
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+Place White King at a1
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□♔□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+Place Black King at g6
+You are currently in Setup state: 
+Set turn
+You are currently in Setup state: 
+Exited setup mode and saved board!
+You are currently in Menu state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□♔□
+5□□□□□□□□
+4□□□□□□□□
+3♙□♙□□□□□
+2♟□♟♘□□□□
+1♚□□□□□□□
+ abcdefgh
+New game
+You are currently in Game state: 
 Final Score:
-White: 0.0
-Black: 0.0
+White: 0.5
+Black: 0.5
 End program

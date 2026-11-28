@@ -1,2 +1,21 @@
 setup
-+ a2
++ P a2
++ p a3
++ P c2
++ p c3
++ n d2
++ K a1
++ k g6
+done
+g
+setup
++ P a2
++ p a3
++ P c2
++ p c3
++ n d2
++ K a1
++ k g6
+= black
+done
+g

@@ -1,0 +1,103 @@
+Welcome to the chess menu!
+Choose one of the commands:
+
+game <white-player> <black-player> <undo>
+    starts a new game with <white-player> and <black-player>
+
+    <white-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the white pieces
+
+    <black-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the black pieces
+
+    <undo>: undo
+        Add in the word undo if you want to enable the undo command
+
+    ex. "game human computer3 undo" or "game computer3 human"  
+
+setup
+    enters setup mode to set up your own initial board configurations. in this mode, you can place and remove your own pieces and play a game with the board you created.
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1□□□□□□□□
+ abcdefgh
+Entered setup mode.
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1□□□□♚□□□
+ abcdefgh
+Place White King at e1
+You are currently in Setup state: 
+
+8□□□□□□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1♜□□□♚□□□
+ abcdefgh
+Place White Rook at a1
+You are currently in Setup state: 
+
+8□□□□♔□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1♜□□□♚□□□
+ abcdefgh
+Place Black King at e8
+You are currently in Setup state: 
+Exited setup mode and saved board!
+You are currently in Menu state: 
+
+8□□□□♔□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1♜□□□♚□□□
+ abcdefgh
+New game
+You are currently in Game state: 
+
+8□□□□♔□□□
+7□□□□□□□□
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□□□□□□□□
+1□□♚♜□□□□
+ abcdefgh
+Moved White King from e1 to c1
+You are currently in Game state: 
+Final Score:
+White: 0.0
+Black: 0.0
+End program

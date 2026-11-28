@@ -253,7 +253,8 @@ void GameController::setupRemove(const Command &cmd)
 void GameController::enterSetup()
 {
     view_->pushMessages("Entered setup mode.");
-    board_.clear();
+    if (!customStart_)
+        board_.clear();
     turn_ = Color::White;
     customStart_ = false;
     state_ = GameState::Setup;

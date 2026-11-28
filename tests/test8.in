@@ -1,0 +1,9 @@
+setup
++ p d5
++ K e3
++ k e8
+done
+g
+m e3 d3
+m e8 f8
+m d3 c4
