@@ -1,0 +1,259 @@
+Welcome to the chess menu!
+Choose one of the commands:
+
+game <white-player> <black-player> <undo>
+    starts a new game with <white-player> and <black-player>
+
+    <white-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the white pieces
+
+    <black-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the black pieces
+
+    <undo>: undo
+        Add in the word undo if you want to enable the undo command
+
+    ex. "game human computer3 undo" or "game computer3 human"  
+
+setup
+    enters setup mode to set up your own initial board configurations. in this mode, you can place and remove your own pieces and play a game with the board you created.
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2♟♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+New game
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6□□□□□□□□
+5□□□□□□□□
+4♟□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from a2 to a4
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙□♙♙♙♙♙♙
+6□□□□□□□□
+5□♙□□□□□□
+4♟□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from b7 to b5
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙□♙♙♙♙♙♙
+6□□□□□□□□
+5□♟□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from a4 to b5
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7□□♙♙♙♙♙♙
+6□□□□□□□□
+5♙♟□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from a7 to a5
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7□□♙♙♙♙♙♙
+6♟□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from b5 to a6
+You are currently in Game state: 
+
+8□♘♗♕♔♗♘♖
+7♖□♙♙♙♙♙♙
+6♟□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Rook from a8 to a7
+You are currently in Game state: 
+
+8□♘♗♕♔♗♘♖
+7♖□♙♙♙♙♙♙
+6♟□□□□□□□
+5□□□□□□□□
+4□□□□□□□♟
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from h2 to h4
+You are currently in Game state: 
+
+8□♘♗♕♔♗♘♖
+7□♖♙♙♙♙♙♙
+6♟□□□□□□□
+5□□□□□□□□
+4□□□□□□□♟
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Rook from a7 to b7
+You are currently in Game state: 
+
+8□♘♗♕♔♗♘♖
+7♟♖♙♙♙♙♙♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□♟
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from a6 to a7
+You are currently in Game state: 
+
+8□♘♗♕♔♗♘♖
+7♟♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□♙□
+4□□□□□□□♟
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from g7 to g5
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□♙□
+4□□□□□□□♟
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Queen from a7 to a8
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□♙
+3□□□□□□□□
+2□♟♟♟♟♟♟□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from g5 to h4
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□♟♙
+3□□□□□□□□
+2□♟♟♟♟♟□□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from g2 to g4
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□♙□
+2□♟♟♟♟♟□□
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from h4 to g3
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□♙♞
+2□♟♟♟♟♟□□
+1♜♞♝♛♚♝□♜
+ abcdefgh
+Moved White Knight from g1 to h3
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□□□
+4□□□□□□□□
+3□□□□□□□♞
+2□♟♟♟♟♟♙□
+1♜♞♝♛♚♝□♜
+ abcdefgh
+Moved Black Pawn from g3 to g2
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□♞□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟♙□
+1♜♞♝♛♚♝□♜
+ abcdefgh
+Moved White Knight from h3 to g5
+You are currently in Game state: 
+
+8♛♘♗♕♔♗♘♖
+7□♖♙♙♙♙□♙
+6□□□□□□□□
+5□□□□□□♞□
+4□□□□□□□□
+3□□□□□□□□
+2□♟♟♟♟♟□□
+1♜♞♝♛♚♝♕♜
+ abcdefgh
+Moved Black Queen from g2 to g1
+You are currently in Game state: 
+White resigns. Black wins!
+You are currently in Menu state: 
+Final Score:
+White: 0.0
+Black: 1.0
+End program
