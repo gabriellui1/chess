@@ -16,8 +16,8 @@ public:
     Computer(Color color, const Rules &rules) : Player(color), rules_(rules) {}
     virtual ~Computer() = default;
 
-    bool isHuman() const;
-    virtual std::vector<Move> choose(const Command &, const Board &, const std::vector<Move> &legal) = 0;
+    bool isHuman() const override;
+    virtual std::vector<Move> choose(const Command &cmd, const Board &board, const std::vector<Move> &legal) = 0;
 };
 
 #endif

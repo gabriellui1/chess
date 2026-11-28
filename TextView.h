@@ -13,7 +13,7 @@ private:
     std::ostream &out_;
     std::vector<std::string> messages_;
     void drawBoard(const Board &board);
-    void drawBetterBoard(const Board &board);
+    // void drawBetterBoard(const Board &board); idk do we want this?
 
 public:
     explicit TextView(std::ostream &out = std::cout);
