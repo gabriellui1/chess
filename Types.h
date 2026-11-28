@@ -41,22 +41,20 @@ enum class PieceType
 };
 
 const std::unordered_map<PieceType, int> PIECE_VALUES = {
-    { PieceType::Pawn,   1 },
-    { PieceType::Knight, 3 },
-    { PieceType::Bishop, 3 },
-    { PieceType::Rook,   5 },
-    { PieceType::Queen,  9 },
-    { PieceType::King,   -1 }
-};
+    {PieceType::Pawn, 1},
+    {PieceType::Knight, 3},
+    {PieceType::Bishop, 3},
+    {PieceType::Rook, 5},
+    {PieceType::Queen, 9},
+    {PieceType::King, -1}};
 
 const std::unordered_map<PieceType, char> PIECE_CHAR = {
-    { PieceType::Pawn,   'p' },
-    { PieceType::Knight, 'n' },
-    { PieceType::Bishop, 'b' },
-    { PieceType::Rook,   'r' },
-    { PieceType::Queen,  'q' },
-    { PieceType::King,   'k' }
-};
+    {PieceType::Pawn, 'p'},
+    {PieceType::Knight, 'n'},
+    {PieceType::Bishop, 'b'},
+    {PieceType::Rook, 'r'},
+    {PieceType::Queen, 'q'},
+    {PieceType::King, 'k'}};
 
 enum class GameState
 {
