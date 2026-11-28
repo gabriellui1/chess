@@ -118,7 +118,10 @@ static std::string ambiguous(const Board &board, const Move &move, PieceType pie
     {
         for (int c = 0; c < 8; ++c)
         {
-            if (r == move.from.row && c == move.from.col) { continue; }
+            if (r == move.from.row && c == move.from.col)
+            {
+                continue;
+            }
             const auto &other = board.at(Position{r, c});
             if (other != nullptr && other->getColor() == color && other->getType() == piece)
             {
@@ -141,33 +144,49 @@ static std::string ambiguous(const Board &board, const Move &move, PieceType pie
             }
         }
     }
-    if (!a) { return ""; }
-    if (!matchCol) { return std::string(1, static_cast<char>('a' + move.from.col)); }
-    if (!matchRow) { return std::string(1, static_cast<char>('1' + move.from.row)); }
+    if (!a)
+    {
+        return "";
+    }
+    if (!matchCol)
+    {
+        return std::string(1, static_cast<char>('a' + move.from.col));
+    }
+    if (!matchRow)
+    {
+        return std::string(1, static_cast<char>('1' + move.from.row));
+    }
     return squareToString(move.from);
 }
 
-std::string Board::generateMoveSan(const Move &move, PieceType piece, Color color, bool isCapture) const {
-    if (move.kind == MoveKind::Castle) {
+std::string Board::generateMoveSan(const Move &move, PieceType piece, Color color, bool isCapture) const
+{
+    if (move.kind == MoveKind::Castle)
+    {
         return (move.to.col == 6) ? "O-O" : "O-O-O";
     }
     std::string san;
-    if (piece == PieceType::Pawn) {
-        if (isCapture) {
+    if (piece == PieceType::Pawn)
+    {
+        if (isCapture)
+        {
             san += static_cast<char>('a' + move.from.col);
             san += 'x';
         }
         san += squareToString(move.to);
-        if (move.kind == MoveKind::Promotion && !move.promoteTo.empty()) {
+        if (move.kind == MoveKind::Promotion && !move.promoteTo.empty())
+        {
             san += '=';
             san += toUpper(PIECE_CHAR.at(move.promoteTo[0]));
         }
         return san;
     }
-    else {
+    else
+    {
         san += toUpper(PIECE_CHAR.at(piece));
         san += ambiguous(*this, move, piece, color);
-        if (isCapture) {
+        if (isCapture)
+        {
             san += 'x';
         }
         san += squareToString(move.to);
@@ -346,22 +365,23 @@ void Board::emptySquares()
     history_.clear();
 }
 
-bool Board::canUndo() const {return !history_.empty();}
+bool Board::canUndo() const { return !history_.empty(); }
 
 bool Board::castlingRights(Color color, bool kingside) const
 {
     int x = (color == Color::White) ? 0 : 7;
     int rookPos = kingside ? 7 : 0;
-    const auto & king = squares_[x][4];
-    const auto & rook = squares_[x][rookPos];
+    const auto &king = squares_[x][4];
+    const auto &rook = squares_[x][rookPos];
     bool kingGood = false;
-    if (king != nullptr && king->getType() == PieceType::King
-        && king->getColor() == color && !king->hasMoved()) {
+    if (king != nullptr && king->getType() == PieceType::King && king->getColor() == color && !king->hasMoved())
+    {
         kingGood = true;
     }
     bool rookGood = false;
     if (rook != nullptr && rook->getType() == PieceType::Rook &&
-           rook->getColor() == color && !rook->hasMoved()) {
+        rook->getColor() == color && !rook->hasMoved())
+    {
         rookGood = true;
     }
     return kingGood && rookGood;
@@ -386,24 +406,29 @@ std::string Board::getPGN() const
 {
     std::string pgn;
     int count = 1;
-    for (int i = 0; i < static_cast<int>(history_.size()); ++i) {
+    for (int i = 0; i < static_cast<int>(history_.size()); ++i)
+    {
         const UndoRecord &r = history_[i];
-        if (i > 0) {
+        if (i > 0)
+        {
             pgn += ' ';
         }
-        if (r.movedColor == Color::White) {
+        if (r.movedColor == Color::White)
+        {
             pgn += std::to_string(count) + ". ";
         }
         // assuming no custom positions
         pgn += r.san;
-        if (r.movedColor == Color::Black) {
+        if (r.movedColor == Color::Black)
+        {
             ++count;
         }
     }
     return pgn;
 }
 
-std::string Board::getKey() const {
+std::string Board::getKey() const
+{
     std::string fen;
     for (int i = 7; i >= 0; --i)
     {
@@ -423,10 +448,15 @@ std::string Board::getKey() const {
                     empty = 0;
                 }
                 char c = PIECE_CHAR.at(p->getType());
-                if (p->getColor() == Color::Black) {
-                    if (c >= 'A' && c <= 'Z') c += ('a' - 'A');
-                } else {
-                    if (c >= 'a' && c <= 'z') c -= ('a' - 'A');
+                if (p->getColor() == Color::Black)
+                {
+                    if (c >= 'A' && c <= 'Z')
+                        c += ('a' - 'A');
+                }
+                else
+                {
+                    if (c >= 'a' && c <= 'z')
+                        c -= ('a' - 'A');
                 }
                 fen += c;
             }
@@ -444,38 +474,67 @@ std::string Board::getKey() const {
     fen += (history_.size() % 2 == 0) ? " w " : " b ";
 
     bool rights = false;
-    if (castlingRights(Color::White, true)) { fen += 'K'; rights = true; }
-    if (castlingRights(Color::White, false)) { fen += 'Q'; rights = true; }
-    if (castlingRights(Color::Black, true)) { fen += 'k'; rights = true; }
-    if (castlingRights(Color::Black, false)) { fen += 'q'; rights = true; }
-    if (!rights) { fen += '-'; }
+    if (castlingRights(Color::White, true))
+    {
+        fen += 'K';
+        rights = true;
+    }
+    if (castlingRights(Color::White, false))
+    {
+        fen += 'Q';
+        rights = true;
+    }
+    if (castlingRights(Color::Black, true))
+    {
+        fen += 'k';
+        rights = true;
+    }
+    if (castlingRights(Color::Black, false))
+    {
+        fen += 'q';
+        rights = true;
+    }
+    if (!rights)
+    {
+        fen += '-';
+    }
 
     // enpassant
     fen += ' ';
-    if (history_.empty()) {
+    if (history_.empty())
+    {
         fen += "-";
-    } else {
+    }
+    else
+    {
         const Move &last = history_.back().move;
         const auto &piece = squares_[last.to.row][last.to.col];
-        if (piece != nullptr && piece->getType() == PieceType::Pawn) {
+        if (piece != nullptr && piece->getType() == PieceType::Pawn)
+        {
             int diff = last.to.row - last.from.row;
-            if (diff == 2 || diff == -2) {
+            if (diff == 2 || diff == -2)
+            {
                 int x = last.to.col;
                 int y = (last.from.row + last.to.row) / 2;
-                Position square{ y, x };
+                Position square{y, x};
                 std::string s = squareToString(square);
                 fen += s;
-            } else {
+            }
+            else
+            {
                 fen += "-";
             }
-        } else {
+        }
+        else
+        {
             fen += "-";
         }
     }
     return fen;
 }
 
-std::string Board::boardFEN() const {
+std::string Board::boardFEN() const
+{
     std::string fen = getKey();
     fen += ' ' + std::to_string(fiftyMoveCount());
     fen += ' ' + std::to_string(1 + history_.size() / 2);
@@ -487,7 +546,8 @@ int Board::repeatCount() const
     int n = static_cast<int>(history_.size());
     std::string current = getKey();
     int count = 1;
-    for (int i = n - 2; i >= 0; i -= 2) {
+    for (int i = n - 2; i >= 0; i -= 2)
+    {
         if (history_[i].previousKey == current)
         {
             ++count;
@@ -498,7 +558,8 @@ int Board::repeatCount() const
 
 void Board::appendSanSuffix(char suffix)
 {
-    if (!history_.empty()) {
+    if (!history_.empty())
+    {
         history_.back().san += suffix;
     }
 }
