@@ -82,7 +82,10 @@ enum class CommandType
     Remove,
     SetTurn,
     Done,
-    Help
+    Clear,
+    LoadStart,
+    Help,
+    Quit
 };
 
 enum class PlayerType

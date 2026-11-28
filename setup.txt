@@ -33,8 +33,8 @@ done
 clear
     removes every piece off the board
 
-reset
-    clears and resets the board to the standard position
+loadstart
+    clears and sets the board to the standard position
 
 help
     list of commands in your current state

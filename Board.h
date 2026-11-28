@@ -18,6 +18,7 @@ private:
     void notifyObservers();
     void applyMove(const Move &move);
     void undoMove();
+    void removeSquare(Position pos);
     void emptySquares();
 
 public:

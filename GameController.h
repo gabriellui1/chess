@@ -27,6 +27,7 @@ private:
     Color turn_;
     GameState state_;
     bool customStart_;
+    bool exit_;
     bool undoEnabled_;
 
     void execute(const Command &cmd);
@@ -40,6 +41,7 @@ private:
     void finishSetup();
     void printFinalScore();
     void undoMove();
+
 public:
     GameController(std::shared_ptr<TextView> view);
     void run();

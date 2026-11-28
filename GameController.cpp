@@ -20,7 +20,8 @@ GameController::GameController(std::shared_ptr<TextView> view)
       rules_({}),
       turn_(Color::White),
       customStart_(false),
-      undoEnabled_(false)
+      undoEnabled_(false),
+      exit_(false)
 {
     board_.attach(view_);
 }
@@ -48,7 +49,8 @@ void GameController::run()
     view_->showStartMenu();
     std::string input;
     Command cmd;
-    while (std::getline(std::cin, input))
+    exit_ = false;
+    while (!exit_ && std::getline(std::cin, input))
     {
         cmd = parser_.parse(input, state_);
         execute(cmd);
@@ -80,7 +82,7 @@ void GameController::execute(const Command &cmd)
         setupRemove(cmd);
         break;
     case CommandType::SetTurn:
-        view_->show("Set turn");
+        view_->pushMessages("Set turn");
         turn_ = cmd.color;
         break;
     case CommandType::Resign:
@@ -88,6 +90,14 @@ void GameController::execute(const Command &cmd)
         break;
     case CommandType::Done:
         finishSetup();
+        break;
+    case CommandType::Clear:
+        view_->pushMessages("Clearing board");
+        board_.clear();
+        break;
+    case CommandType::LoadStart:
+        view_->pushMessages("Loading starting board");
+        board_.loadStandardPosition();
         break;
     case CommandType::Help:
         switch (state_)
@@ -106,6 +116,10 @@ void GameController::execute(const Command &cmd)
     case CommandType::Undo:
         undoMove();
         break;
+    case CommandType::Quit:
+        view_->show("Exiting chess");
+        exit_ = true;
+        return;
     default:
         break;
     }
@@ -208,7 +222,7 @@ void GameController::setupRemove(const Command &cmd)
         return;
     }
     // the code pieceToString(board_.at(chosen[0].to)->getType()) is scuffed, pls fix
-    view_->pushMessages(std::format("Remove {} {} at square {}", colorToString(cmd.color), pieceToString(board_.at(cmd.square)->getType()), squareToString(cmd.square)));
+    view_->pushMessages(std::format("Remove {} {} at square {}", colorToString(board_.at(cmd.square)->getColor()), pieceToString(board_.at(cmd.square)->getType()), squareToString(cmd.square)));
     board_.remove(cmd.square);
 }
 
