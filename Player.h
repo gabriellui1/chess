@@ -17,7 +17,7 @@ public:
 
     virtual bool isHuman() const = 0;
     Color getColor() const;
-    virtual std::vector<Move> choose(const Command &, const Board &, const std::vector<Move> &legal) = 0;
+    virtual std::vector<Move> choose(const Command &cmd, const Board &board, const std::vector<Move> &legal) = 0;
 };
 
 class Human : public Player
@@ -25,7 +25,7 @@ class Human : public Player
 
 public:
     using Player::Player;
-    std::vector<Move> choose(const Command &, const Board &, const std::vector<Move> &legal) override;
+    std::vector<Move> choose(const Command &cmd, const Board &board, const std::vector<Move> &legal) override;
     bool isHuman() const override;
 };
 #endif

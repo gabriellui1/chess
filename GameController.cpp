@@ -156,7 +156,7 @@ void GameController::playMove(const Command &cmd)
     board_.apply(chosen[0]);
     // the code pieceToString(board_.at(chosen[0].to)->getType()) is scuffed, pls fix
     view_->pushMessages(std::format("Moved {} {} from {} to {}", colorToString(turn_), pieceToString(board_.at(chosen[0].to)->getType()), squareToString(chosen[0].from), squareToString(chosen[0].to)));
-    turn_ = (turn_ == Color::White) ? Color::Black : Color::White;
+    turn_ = !turn_;
     legal_ = rules_.legalMoves(board_, turn_); // i dont know what these do
     switch (rules_.status(board_, turn_, legal_))
     {
@@ -166,7 +166,7 @@ void GameController::playMove(const Command &cmd)
         break;
     case GameStatus::Checkmate:
         view_->pushMessages((turn_ == Color::Black) ? "Checkmate! White wins!" : "Checkmate! Black wins!");
-        scores_.addWin((turn_ == Color::White) ? Color::Black : Color::White);
+        scores_.addWin(!turn_);
         state_ = GameState::Menu;
         board_.appendSanSuffix('#');
         break;
@@ -259,7 +259,7 @@ void GameController::finishSetup()
 
 void GameController::resign()
 {
-    Color winner = (turn_ == Color::White) ? Color::Black : Color::White;
+    Color winner = !turn_;
     view_->pushMessages((winner == Color::White) ? "Black resigns. White wins!" : "White resigns. Black wins!");
     scores_.addWin(winner);
     state_ = GameState::Menu;
