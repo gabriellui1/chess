@@ -6,8 +6,9 @@ setup
 + r a8
 + r h8
 done
-game human human
+game human human undo
 move e1 g1
+undo
 move e8 g8
 resign
 setup
@@ -18,7 +19,8 @@ setup
 + r a8
 + r h8
 done
-game human human
+game human human undo
 move e1 c1
+undo
 move e8 c8
 resign
