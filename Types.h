@@ -86,7 +86,7 @@ enum class CommandType
     Clear,
     LoadStart,
     Help,
-    Quit
+    Quit,
     PGN
 };
 
