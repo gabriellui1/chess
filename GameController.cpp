@@ -120,6 +120,9 @@ void GameController::execute(const Command &cmd)
         view_->show("Exiting chess");
         exit_ = true;
         return;
+    case CommandType::PGN:
+        showPGN();
+        break;
     default:
         break;
     }
@@ -127,9 +130,22 @@ void GameController::execute(const Command &cmd)
     view_->showMessages();
 }
 
+void GameController::showPGN()
+{
+    view_->clearMessages();
+    std::string pgn = board_.getPGN();
+    if (pgn.empty())
+    {
+        view_->pushMessages("No moves played yet.");
+    }
+    else
+    {
+        view_->pushMessages(pgn);
+    }
+}
+
 void GameController::playMove(const Command &cmd)
 {
-
     std::unique_ptr<Player> &currentPlayer = (turn_ == Color::White) ? whitePlayer_ : blackPlayer_;
     if (currentPlayer->isHuman() && (!isSquareValid(cmd.from) || !isSquareValid(cmd.to)))
     {
@@ -160,11 +176,13 @@ void GameController::playMove(const Command &cmd)
     {
     case GameStatus::Check:
         view_->pushMessages((turn_ == Color::White) ? "White is in check." : "Black is in check.");
+        board_.appendSanSuffix('+');
         break;
     case GameStatus::Checkmate:
         view_->pushMessages((turn_ == Color::Black) ? "Checkmate! White wins!" : "Checkmate! Black wins!");
         scores_.addWin(!turn_);
         state_ = GameState::Menu;
+        board_.appendSanSuffix('#');
         break;
     case GameStatus::Stalemate:
         view_->pushMessages("Stalemate!");
@@ -173,6 +191,11 @@ void GameController::playMove(const Command &cmd)
         break;
     case GameStatus::ThreeFoldRepetition:
         view_->pushMessages("Threefold repetition.");
+        scores_.addDraw();
+        state_ = GameState::Menu;
+        break;
+    case GameStatus::FiftyMove:
+        view_->pushMessages("Draw by fifty moves rule");
         scores_.addDraw();
         state_ = GameState::Menu;
         break;
@@ -199,6 +222,7 @@ void GameController::startGame(PlayerType whiteSpec, PlayerType blackSpec, bool 
     {
         view_->clearMessages();
         view_->pushMessages("Stalemate!");
+        scores_.addDraw();
         state_ = GameState::Menu;
         return;
     }
@@ -258,8 +282,8 @@ void GameController::resign()
 void GameController::printFinalScore()
 {
     view_->show("Final Score:");
-    view_->show("White: " + std::to_string(scores_.whiteScore()));
-    view_->show("Black: " + std::to_string(scores_.blackScore()));
+    view_->show("White: " + std::format("{:.1f}", scores_.whiteScore()));
+    view_->show("Black: " + std::format("{:.1f}", scores_.blackScore()));
 }
 
 void GameController::undoMove()

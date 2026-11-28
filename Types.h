@@ -69,6 +69,7 @@ enum class GameStatus
     Checkmate,
     Stalemate,
     ThreeFoldRepetition,
+    FiftyMove,
 };
 enum class CommandType
 {
@@ -86,6 +87,7 @@ enum class CommandType
     LoadStart,
     Help,
     Quit
+    PGN
 };
 
 enum class PlayerType
