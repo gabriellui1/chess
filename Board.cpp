@@ -41,9 +41,20 @@ const std::unique_ptr<Piece> &Board::at(Position pos) const
 
 void Board::place(Position pos, std::unique_ptr<Piece> &piece)
 {
-    remove(pos);
+    removeSquare(pos);
     squares_[pos.row][pos.col] = std::move(piece);
     notifyObservers();
+}
+
+void Board::removeSquare(Position pos)
+{
+    if (!isOnBoard(pos))
+        return;
+
+    if (at(pos) != nullptr)
+    {
+        squares_[pos.row][pos.col].reset();
+    }
 }
 
 void Board::remove(Position pos)
@@ -222,7 +233,8 @@ void Board::notifyObservers()
         }
         return true; });
 
-    for (const auto &observer : liveObservers){
+    for (const auto &observer : liveObservers)
+    {
         observer->onBoardChanged(*this);
     }
 }
@@ -327,7 +339,7 @@ void Board::emptySquares()
         for (int col = 0; col < 8; col++)
         {
             Position pos{row, col};
-            remove(pos);
+            removeSquare(pos);
             squares_[row][col] = nullptr;
         }
     }
@@ -396,12 +408,17 @@ std::string Board::getKey() const {
     for (int i = 7; i >= 0; --i)
     {
         int empty = 0;
-        for (int j = 0; j < 8; j++) {
+        for (int j = 0; j < 8; j++)
+        {
             const auto &p = squares_[i][j];
-            if (p == nullptr) {
+            if (p == nullptr)
+            {
                 ++empty;
-            } else {
-                if (empty > 0) {
+            }
+            else
+            {
+                if (empty > 0)
+                {
                     fen += std::to_string(empty);
                     empty = 0;
                 }
@@ -414,7 +431,8 @@ std::string Board::getKey() const {
                 fen += c;
             }
         }
-        if (empty > 0) {
+        if (empty > 0)
+        {
             fen += std::to_string(empty);
             empty = 0;
         }
@@ -464,7 +482,8 @@ std::string Board::boardFEN() const {
     return fen;
 }
 
-int Board::repeatCount() const {
+int Board::repeatCount() const
+{
     int n = static_cast<int>(history_.size());
     std::string current = getKey();
     int count = 1;

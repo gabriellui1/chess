@@ -83,7 +83,10 @@ enum class CommandType
     Remove,
     SetTurn,
     Done,
+    Clear,
+    LoadStart,
     Help,
+    Quit
     PGN
 };
 

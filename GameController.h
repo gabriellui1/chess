@@ -27,6 +27,7 @@ private:
     Color turn_;
     GameState state_;
     bool customStart_;
+    bool exit_;
     bool undoEnabled_;
 
     void execute(const Command &cmd);

@@ -74,8 +74,10 @@ Command CommandParser::parseMenu(const std::string &command) const
             return cmd;
         }
         cmd.blackSpec = stringToPlayer(word);
-        if (iss >> word){
-            if (word != "undo"){
+        if (iss >> word)
+        {
+            if (word != "undo")
+            {
                 cmd.errMessages.push_back("Usage: game [white] [black] [undo]");
                 return cmd;
             }
@@ -139,7 +141,8 @@ Command CommandParser::parseGame(const std::string &command) const
         cmd.type = CommandType::Move;
         return cmd;
     }
-    if (word == "undo"){
+    if (word == "undo")
+    {
         cmd.type = CommandType::Undo;
         return cmd;
     }
@@ -222,6 +225,17 @@ Command CommandParser::parseSetup(const std::string &command) const
         return cmd;
     }
 
+    if (word == "clear")
+    {
+        cmd.type = CommandType::Clear;
+        return cmd;
+    }
+
+    if (word == "loadstart")
+    {
+        cmd.type = CommandType::LoadStart;
+        return cmd;
+    }
     return cmd;
 }
 
@@ -236,6 +250,11 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     if (word == "help")
     {
         cmd.type = CommandType::Help;
+        return cmd;
+    }
+    if (word == "quit")
+    {
+        cmd.type = CommandType::Quit;
         return cmd;
     }
 
@@ -256,7 +275,8 @@ Command CommandParser::parse(const std::string &line, GameState state) const
         cmd.errMessages.push_back("Game/setup mode is currently running. Please end it first.");
         return cmd;
     }
-    if (gameCommand.type == CommandType::Undo && state != GameState::Game){
+    if (gameCommand.type == CommandType::Undo && state != GameState::Game)
+    {
         cmd.type = CommandType::Invalid;
         cmd.errMessages.push_back("Undo is only available during a game.");
         return cmd;
