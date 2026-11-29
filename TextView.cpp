@@ -30,7 +30,7 @@ void TextView::drawBetterBoard(const Board &board)
         for (int col = 0; col <= 7; col++)
         {
             Position pos{row, col};
-            out_ << ((board.at(pos) == nullptr) ? "＿" : chessSymbolFor(*board.at(pos)));
+            out_ << ((board.at(pos) == nullptr) ? "－" : chessSymbolFor(*board.at(pos)));
         }
         out_ << std::endl;
     }
@@ -39,7 +39,7 @@ void TextView::drawBetterBoard(const Board &board)
 
 void TextView::onBoardChanged(const Board &board)
 {
-    drawBetterBoard(board);
+    drawBoard(board);
 }
 
 void TextView::show(const std::string &message)
