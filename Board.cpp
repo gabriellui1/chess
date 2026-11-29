@@ -276,6 +276,17 @@ void Board::detach(const std::shared_ptr<BoardObserver> &observer)
 
 void Board::applyMove(const Move &move)
 {
+    // code to solve weird edge case
+    // because there is no way of knowing who went first
+    // if it is a custom position
+    if (history_.size() == 1 && history_[0].movedColor == Color::Black)
+    {
+        auto pos = history_[0].previousKey.find(' ');
+        if (pos != std::string::npos)
+        {
+            history_[0].previousKey[pos + 1] = 'b';
+        }
+    }
     UndoRecord undo;
     undo.previousKey = getKey();
     undo.move = move;
@@ -424,7 +435,10 @@ std::string Board::getPGN() const
         {
             pgn += std::to_string(count) + ". ";
         }
-        // maybe i fixed for custom position??
+        else if (i == 0)
+        {
+            pgn += std::to_string(count) + "... ";
+        }
         pgn += r.san;
         if (r.movedColor == Color::Black)
         {
@@ -478,7 +492,9 @@ std::string Board::getKey() const
             fen += '/';
         }
     }
-    fen += (history_.size() % 2 == 0) ? " w " : " b ";
+    Color start = history_.empty() ? Color::White : history_[0].movedColor;
+    Color toMove = (history_.size() % 2 == 0) ? start : !start;
+    fen += (toMove == Color::White) ? " w " : " b ";
 
     bool rights = false;
     if (castlingRights(Color::White, true))
@@ -543,8 +559,10 @@ std::string Board::getKey() const
 std::string Board::boardFEN() const
 {
     std::string fen = getKey();
+    Color start = history_.empty() ? Color::White : history_[0].movedColor;
+    int offset = (start == Color::Black) ? 1 : 0;
     fen += ' ' + std::to_string(fiftyMoveCount());
-    fen += ' ' + std::to_string(1 + history_.size() / 2);
+    fen += ' ' + std::to_string(1 + (static_cast<int>(history_.size()) + offset) / 2);
     return fen;
 }
 
