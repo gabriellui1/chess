@@ -163,6 +163,11 @@ Command CommandParser::parseGame(const std::string &command) const
         cmd.type = CommandType::Resign;
         return cmd;
     }
+    if (word == "pgn")
+    {
+        cmd.type = CommandType::PGN;
+        return cmd;
+    }
 
     return cmd;
 }
@@ -175,7 +180,7 @@ Command CommandParser::parseSetup(const std::string &command) const
 
     if (!isWordValid(iss, word, cmd))
         return cmd;
-    
+
     word = toLower(word);
     if (word == "+")
     {
@@ -273,12 +278,6 @@ Command CommandParser::parse(const std::string &line, GameState state) const
         return cmd;
     }
 
-    if (word == "pgn")
-    {
-        cmd.type = CommandType::PGN;
-        return cmd;
-    }
-
     Command menuCommand = parseMenu(line);
     Command gameCommand = parseGame(line);
     Command setupCommand = parseSetup(line);
@@ -287,9 +286,9 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     if (state != GameState::Menu && menuCommand.type != CommandType::Invalid && gameCommand.type == CommandType::Invalid && setupCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        if(state == GameState::Game)
+        if (state == GameState::Game)
             cmd.errMessages.push_back("Game mode is currently running. Please end it first.");
-        else if(state == GameState::Setup)
+        else if (state == GameState::Setup)
             cmd.errMessages.push_back("Setup mode is currently running. Please end it first.");
         return cmd;
     }
@@ -302,18 +301,18 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     if (state != GameState::Game && gameCommand.type != CommandType::Invalid && menuCommand.type == CommandType::Invalid && setupCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        if(state == GameState::Setup)
+        if (state == GameState::Setup)
             cmd.errMessages.push_back("Setup mode is still active, please enter game mode.");
-        else if(state == GameState::Menu)
+        else if (state == GameState::Menu)
             cmd.errMessages.push_back("Please start a game first.");
         return cmd;
     }
     if (state != GameState::Setup && setupCommand.type != CommandType::Invalid && menuCommand.type == CommandType::Invalid && gameCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        if(state == GameState::Game)
+        if (state == GameState::Game)
             cmd.errMessages.push_back("Game mode is currently running. Please end it first.");
-        else if(state == GameState::Menu)
+        else if (state == GameState::Menu)
             cmd.errMessages.push_back("Please enter setup mode first.");
         return cmd;
     }
