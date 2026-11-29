@@ -84,13 +84,13 @@ std::vector<Position> Pawn::attackSquare(const Board &board, Position from) cons
     std::vector<Position> pos;
 
     Position capture_right{from.row + direction, from.col + 1}; // test right capture
-    if (board.isOnBoard(capture_right) && board.at(capture_right) != Board::outOfBoundsPtr_ && board.at(capture_right)->getColor() != getColor())
+    if (board.isOnBoard(capture_right))
     {
         pos.push_back(capture_right);
     }
 
     Position capture_left{from.row + direction, from.col - 1}; // test left capture
-    if (board.isOnBoard(capture_left) && board.at(capture_left) != Board::outOfBoundsPtr_ && board.at(capture_left)->getColor() != getColor())
+    if (board.isOnBoard(capture_left))
     {
         pos.push_back(capture_left);
     }
