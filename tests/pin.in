@@ -1,0 +1,22 @@
+setup
++ k e8
++ K e1
++ p e7
++ P d6
++ R e2
+= black
+done
+g
+m e7 e6
+resign
+
+setup
++ k e8
++ K e1
++ p e7
++ P d6
++ R e2
+= black
+done
+g
+m e7 d6

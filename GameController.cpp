@@ -204,7 +204,7 @@ void GameController::playMove(const Command &cmd)
 
 void GameController::startGame(PlayerType whiteSpec, PlayerType blackSpec, bool undoEnabled)
 {
-    view_->pushMessages("New game");
+    view_->pushMessages("Starting new game");
     undoEnabled_ = undoEnabled;
     if (!customStart_)
     {
@@ -263,12 +263,17 @@ void GameController::enterSetup()
 void GameController::finishSetup()
 {
     std::vector<std::string> messages = rules_.validateSetup(board_);
-    view_->show(messages);
+
     if (messages.empty())
     {
         view_->pushMessages("Exited setup mode and saved board!");
         state_ = GameState::Menu;
         customStart_ = true;
+    }
+    else
+    {
+        view_->pushMessages("Errors in setup board. Could not exit.");
+        view_->show(messages);
     }
 }
 

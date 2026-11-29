@@ -1,0 +1,21 @@
+setup
++ K f2
++ R a1
++ k e8
++ r e1
+done
+g
+m f2 e1
+m e8 f8
+m e1 c1
+
+resign
+setup
++ K f2
++ R a1
++ k e8
++ r e1
+= black
+done
+g
+m e1 c1

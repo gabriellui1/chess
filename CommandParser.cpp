@@ -245,7 +245,7 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     Command cmd{};
 
     std::istringstream iss(line);
-    std::string word;
+    std::string word = "";
     iss >> word;
     if (word == "help")
     {
@@ -308,7 +308,7 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     }
     if (cmd.errMessages.empty() && cmd.type == CommandType::Invalid)
     {
-        cmd.errMessages.push_back("Invalid command.");
+        cmd.errMessages.push_back("Invalid command \"" + word + "\"");
     }
     return cmd;
 }
