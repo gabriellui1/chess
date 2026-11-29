@@ -209,6 +209,9 @@ void Board::apply(const Move &move)
 
 void Board::undo()
 {
+    if (history_.empty())
+        return;
+
     undoMove();
     notifyObservers();
 }

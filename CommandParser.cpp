@@ -49,6 +49,7 @@ Command CommandParser::parseMenu(const std::string &command) const
     if (!isWordValid(iss, word, cmd))
         return cmd;
 
+    word = toLower(word);
     if (word == "game" || word == "g")
     {
         bool wordExists = static_cast<bool>(iss >> word);
@@ -76,7 +77,7 @@ Command CommandParser::parseMenu(const std::string &command) const
         cmd.blackSpec = stringToPlayer(word);
         if (iss >> word)
         {
-            if (word != "undo")
+            if (toLower(word) != "undo")
             {
                 cmd.errMessages.push_back("Usage: game [white] [black] [undo]");
                 return cmd;
@@ -105,17 +106,27 @@ Command CommandParser::parseGame(const std::string &command) const
     if (!isWordValid(iss, word, cmd))
         return cmd;
 
+    word = toLower(word);
     if (word == "move" || word == "m")
     {
-        if (!isSquareValid(iss, word, cmd.from))
+
+        // move can be called with no arguments, or it can be called with a source and destination
+        bool sourceExists = static_cast<bool>(iss >> word);
+        if (!sourceExists || iss.fail())
         {
             cmd.type = CommandType::Move;
             return cmd;
         }
 
+        if (!parseSquare(word, cmd.from))
+        {
+            cmd.errMessages.push_back("Invalid source square");
+            return cmd;
+        }
+
         if (!isSquareValid(iss, word, cmd.to))
         {
-            cmd.errMessages.push_back("Missing destination square");
+            cmd.errMessages.push_back("Invalid destination square");
             return cmd;
         }
 
@@ -164,7 +175,8 @@ Command CommandParser::parseSetup(const std::string &command) const
 
     if (!isWordValid(iss, word, cmd))
         return cmd;
-
+    
+    word = toLower(word);
     if (word == "+")
     {
         std::vector<std::string> validWords({"q",
@@ -213,7 +225,7 @@ Command CommandParser::parseSetup(const std::string &command) const
             cmd.errMessages.push_back("Change turn to a valid color.");
             return cmd;
         }
-        cmd.color = word == "white" ? Color::White : Color::Black;
+        cmd.color = toLower(word) == "white" ? Color::White : Color::Black;
 
         cmd.type = CommandType::SetTurn;
         return cmd;
@@ -242,11 +254,14 @@ Command CommandParser::parseSetup(const std::string &command) const
 Command CommandParser::parse(const std::string &line, GameState state) const
 {
 
+    // the only command which is intended to be case sensitive is place command +
+    // parse is intended to ignore extra arguments
     Command cmd{};
 
     std::istringstream iss(line);
     std::string word = "";
     iss >> word;
+    word = toLower(word);
     if (word == "help")
     {
         cmd.type = CommandType::Help;
@@ -272,7 +287,10 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     if (state != GameState::Menu && menuCommand.type != CommandType::Invalid && gameCommand.type == CommandType::Invalid && setupCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        cmd.errMessages.push_back("Game/setup mode is currently running. Please end it first.");
+        if(state == GameState::Game)
+            cmd.errMessages.push_back("Game mode is currently running. Please end it first.");
+        else if(state == GameState::Setup)
+            cmd.errMessages.push_back("Setup mode is currently running. Please end it first.");
         return cmd;
     }
     if (gameCommand.type == CommandType::Undo && state != GameState::Game)
@@ -284,13 +302,19 @@ Command CommandParser::parse(const std::string &line, GameState state) const
     if (state != GameState::Game && gameCommand.type != CommandType::Invalid && menuCommand.type == CommandType::Invalid && setupCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        cmd.errMessages.push_back("No game is running.");
+        if(state == GameState::Setup)
+            cmd.errMessages.push_back("Setup mode is still active, please enter game mode.");
+        else if(state == GameState::Menu)
+            cmd.errMessages.push_back("Please start a game first.");
         return cmd;
     }
     if (state != GameState::Setup && setupCommand.type != CommandType::Invalid && menuCommand.type == CommandType::Invalid && gameCommand.type == CommandType::Invalid)
     {
         cmd.type = CommandType::Invalid;
-        cmd.errMessages.push_back("Setup mode has not been started.");
+        if(state == GameState::Game)
+            cmd.errMessages.push_back("Game mode is currently running. Please end it first.");
+        else if(state == GameState::Menu)
+            cmd.errMessages.push_back("Please enter setup mode first.");
         return cmd;
     }
 

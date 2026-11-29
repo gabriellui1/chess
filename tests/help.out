@@ -1,0 +1,225 @@
+Welcome to the chess menu!
+Choose one of the commands:
+
+game <white-player> <black-player> <undo>
+    starts a new game with <white-player> and <black-player>
+
+    <white-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the white pieces
+
+    <black-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the black pieces
+
+    <undo>: undo
+        Add in the word undo if you want to enable the undo command
+
+    ex. "game human computer3 undo" or "game computer3 human"  
+
+setup
+    enters setup mode to set up your own initial board configurations. in this mode, you can place and remove your own pieces and play a game with the board you created.
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1＿＿＿＿＿＿＿＿
+ abcdefgh
+Entered setup mode.
+You are currently in Setup state: 
+List of commands while in setup mode:
+
++ <piece-type> <square>
+    places piece <piece-type> on square <square>. if there is already a piece on square <square>, replace it.
+
+    <piece-type>: Q | R | B | N | P | K | q | r | b | n | p | k 
+        the piece placed on the board, shortened to their starting letter. uppercase will produce white pieces, and lowercase will produce black pieces.
+
+    <square>: [a1-h8]
+        square on the 8x8 board. letter [a-h] specifies file and number [1-8] specifies rank
+    
+    ex. "+ K h1"
+
+- <square>
+    if there exists a piece on square <square>, remove it and leave it empty.
+
+    <square>: [a1-h8]
+        square on the 8x8 board. letter [a-h] specifies file and number [1-8] specifies rank
+    
+    ex. "- c7"
+
+= <color>
+    sets the starting turn of the board to color <color>
+
+    <color>: white | black
+        when a game is started with this board, <color> will be the color that moves first
+
+    ex. "= black"
+
+done
+    checks if the current board is ready for a game. if valid, saves the board for the start of the next game and exits setup mode. if invalid, displays an error message and does nothing. a valid board must have the following: exactly one white king and exactly one black king which are both not in check, and no pawns on the first or last row of the board.
+
+clear
+    removes every piece off the board
+
+loadstart
+    clears and sets the board to the standard position
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+You are currently in Setup state: 
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2♟♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Loading starting board
+You are currently in Setup state: 
+Exited setup mode and saved board!
+You are currently in Menu state: 
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2♟♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Starting new game
+You are currently in Game state: 
+List of available commands while playing a game:
+
+move
+    on a computer player, calculates and performs the next move  
+
+move <source> <destination>
+    on a human player, performs a move on one of your pieces. moves your piece from the square <source> to the square <destination>
+
+    <source>: [a1-h8]
+        source square on the 8x8 board. letter [a-h] specifies file and number [1-8] specifies rank
+
+    <destination>: [a1-h8]
+        destination square on the 8x8 board. letter [a-h] specifies file and number [1-8] specifies rank
+
+    ex. "move e2 e4"
+
+move <source> <destination> <promoting-piece>
+    on a human player, performs a promoting pawn move on your pawn. moves your pawn from the square <source> to the square <destination> and promotes to the piece type <promoting-piece>
+
+    <promoting-piece>: Q | R | B | N
+        the piece that the pawn promotes to, shortened to their starting letter
+
+    ex. "move a7 b8 B"
+
+undo(if enabled)
+    reverts the last move, allowing a player to try a different line
+
+resign
+    forfeits the game as the current player and hands the win over to the opponent
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+You are currently in Game state: 
+White resigns. Black wins!
+You are currently in Menu state: 
+Welcome to the chess menu!
+Choose one of the commands:
+
+game <white-player> <black-player> <undo>
+    starts a new game with <white-player> and <black-player>
+
+    <white-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the white pieces
+
+    <black-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the black pieces
+
+    <undo>: undo
+        Add in the word undo if you want to enable the undo command
+
+    ex. "game human computer3 undo" or "game computer3 human"  
+
+setup
+    enters setup mode to set up your own initial board configurations. in this mode, you can place and remove your own pieces and play a game with the board you created.
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+You are currently in Menu state: 
+
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1＿＿＿＿＿＿＿＿
+ abcdefgh
+Entered setup mode.
+You are currently in Setup state: 
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2♟♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Loading starting board
+You are currently in Setup state: 
+Exited setup mode and saved board!
+You are currently in Menu state: 
+Entered setup mode.
+You are currently in Setup state: 
+
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1＿＿＿＿＿＿＿＿
+ abcdefgh
+Clearing board
+You are currently in Setup state: 
+White needs exactly one king.
+Black needs exactly one king.
+Errors in setup board. Could not exit.
+You are currently in Setup state: 
+Setup mode is currently running. Please end it first.
+You are currently in Setup state: 
+Final Score:
+White: 0.0
+Black: 1.0
+End program

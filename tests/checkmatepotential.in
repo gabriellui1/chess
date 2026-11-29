@@ -1,0 +1,10 @@
+setup
++ K h5
++ q g1
++ k f4
+done
+g
+m h1 h5
+m h5 h4
+m g1 g4
+quit

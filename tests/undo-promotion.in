@@ -1,0 +1,12 @@
+setup
++ K e1
++ k e8
++ P a7
++ r b8
+done
+game human human undo
+move a7 b8 Q
+pgn
+undo
+pgn
+resign

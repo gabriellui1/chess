@@ -1,0 +1,12 @@
+setup
++ K b7
++ r a8
++ k e8
++ p h2
+= black
+done
+g
+m e8 c8
+m h2 h1 R
+m b7 b6
+m e8 c8

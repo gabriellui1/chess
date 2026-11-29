@@ -1,0 +1,12 @@
+setup
++ K e5
++ P f5
++ k a8
++ p g7
++ r h5
+= black
+done
+game human human
+move g7 g5
+move f5 g6
+quit

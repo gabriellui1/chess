@@ -24,71 +24,72 @@ help
 quit
     exits chess
 
-8□□□□□□□□
-7□□□□□□□□
-6□□□□□□□□
-5□□□□□□□□
-4□□□□□□□□
-3□□□□□□□□
-2□□□□□□□□
-1□□□□□□□□
+
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1＿＿＿＿＿＿＿＿
  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
 
-8□□□□□□□□
-7□□□□□□□□
-6□□□□□□□□
-5□□□□□□□□
-4□□□□□□□□
-3□□□□□□□□
-2□□□□□□□□
-1□□□□♚□□□
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1＿＿＿＿♚＿＿＿
  abcdefgh
 Place White King at e1
 You are currently in Setup state: 
 
-8□□□□□□□□
-7□□□□□□□□
-6□□□□□□□□
-5□□□□□□□□
-4□□□□□□□□
-3□□□□□□□□
-2□□□□□□□□
-1♜□□□♚□□□
+8＿＿＿＿＿＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1♜＿＿＿♚＿＿＿
  abcdefgh
 Place White Rook at a1
 You are currently in Setup state: 
 
-8□□□□♔□□□
-7□□□□□□□□
-6□□□□□□□□
-5□□□□□□□□
-4□□□□□□□□
-3□□□□□□□□
-2□□□□□□□□
-1♜□□□♚□□□
+8＿＿＿＿♔＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿＿＿＿
+1♜＿＿＿♚＿＿＿
  abcdefgh
 Place Black King at e8
 You are currently in Setup state: 
 
-8□□□□♔□□□
-7□□□□□□□□
-6□□□□□□□□
-5□□□□□□□□
-4□□□□□□□□
-3□□□□□□□□
-2□□□□□♙□□
-1♜□□□♚□□□
+8＿＿＿＿♔＿＿＿
+7＿＿＿＿＿＿＿＿
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿＿＿＿＿♙＿＿
+1♜＿＿＿♚＿＿＿
  abcdefgh
 Place Black Pawn at f2
 You are currently in Setup state: 
 White's king is in check.
 Errors in setup board. Could not exit.
 You are currently in Setup state: 
-Game/setup mode is currently running. Please end it first.
+Setup mode is currently running. Please end it first.
 You are currently in Setup state: 
-No game is running.
+Setup mode is still active, please enter game mode.
 You are currently in Setup state: 
 Final Score:
 White: 0.0

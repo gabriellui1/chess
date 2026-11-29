@@ -1,0 +1,11 @@
+setup
++ K e1
++ R a1
++ k e8
++ r h8
++ p a2
+done
+g
+m h1 h2
+m e8 g8
+m e1 c1

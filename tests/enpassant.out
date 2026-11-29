@@ -1,0 +1,134 @@
+Welcome to the chess menu!
+Choose one of the commands:
+
+game <white-player> <black-player> <undo>
+    starts a new game with <white-player> and <black-player>
+
+    <white-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the white pieces
+
+    <black-player>: human | computer1 | computer2 | computer3 | computer4
+        choose the type of player playing with the black pieces
+
+    <undo>: undo
+        Add in the word undo if you want to enable the undo command
+
+    ex. "game human computer3 undo" or "game computer3 human"  
+
+setup
+    enters setup mode to set up your own initial board configurations. in this mode, you can place and remove your own pieces and play a game with the board you created.
+
+help
+    list of commands in your current state
+
+quit
+    exits chess
+
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4＿＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2♟♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Starting new game
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙♙♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4♟＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from a2 to a4
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿♙＿＿＿＿＿＿
+4♟＿＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟♟♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from b7 to b5
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿♙＿＿＿＿＿＿
+4♟＿♟＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟＿♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from c2 to c4
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4♟♙♟＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟＿♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from b5 to b4
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙♙♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿♟＿＿＿＿＿
+4♟♙＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟＿♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from c4 to c5
+You are currently in Game state: 
+Illegal move!
+You are currently in Game state: 
+Illegal move!
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙＿♙♙♙♙
+6＿＿＿＿＿＿＿＿
+5＿＿♟♙＿＿＿＿
+4♟♙＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟＿♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved Black Pawn from d7 to d5
+You are currently in Game state: 
+Illegal move!
+You are currently in Game state: 
+Illegal move!
+You are currently in Game state: 
+
+8♖♘♗♕♔♗♘♖
+7♙＿♙＿♙♙♙♙
+6＿＿＿♟＿＿＿＿
+5＿＿＿＿＿＿＿＿
+4♟♙＿＿＿＿＿＿
+3＿＿＿＿＿＿＿＿
+2＿♟＿♟♟♟♟♟
+1♜♞♝♛♚♝♞♜
+ abcdefgh
+Moved White Pawn from c5 to d6
+You are currently in Game state: 
+Final Score:
+White: 0.0
+Black: 0.0
+End program

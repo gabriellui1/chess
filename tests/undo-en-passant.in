@@ -1,0 +1,12 @@
+setup
++ K e1
++ k e8
++ P e5
++ p d7
+= black
+done
+game human human undo
+move d7 d5
+move e5 d6
+undo
+resign

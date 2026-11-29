@@ -97,6 +97,7 @@ void GameController::execute(const Command &cmd)
         break;
     case CommandType::LoadStart:
         view_->pushMessages("Loading starting board");
+        turn_ = Color::White;
         board_.loadStandardPosition();
         break;
     case CommandType::Help:
@@ -164,7 +165,7 @@ void GameController::playMove(const Command &cmd)
     if (chosen.empty() || !isSquareValid(chosen[0].from) || !isSquareValid(chosen[0].to))
     {
         view_->clearMessages();
-        view_->pushMessages("Illegal Move!");
+        view_->pushMessages("Illegal move!");
         return;
     }
     board_.apply(chosen[0]);
@@ -254,8 +255,10 @@ void GameController::enterSetup()
 {
     view_->pushMessages("Entered setup mode.");
     if (!customStart_)
+    {
         board_.clear();
-    turn_ = Color::White;
+        turn_ = Color::White;
+    }
     customStart_ = false;
     state_ = GameState::Setup;
 }
