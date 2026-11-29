@@ -416,11 +416,15 @@ std::string Board::getPGN() const
         {
             pgn += ' ';
         }
-        if (r.movedColor == Color::White)
+        else if (i == 0 && r.movedColor == Color::Black)
+        {
+            pgn += "1. ... ";
+        }
+        else if (r.movedColor == Color::White)
         {
             pgn += std::to_string(count) + ". ";
         }
-        // assuming no custom positions
+        // maybe i fixed for custom position??
         pgn += r.san;
         if (r.movedColor == Color::Black)
         {
