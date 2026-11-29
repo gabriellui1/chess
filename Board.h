@@ -20,6 +20,9 @@ private:
     void undoMove();
     void removeSquare(Position pos);
     void emptySquares();
+    bool castlingRights(Color color, bool kingside) const;
+    std::string getKey() const;
+    std::string generateMoveSan(const Move &move, PieceType piece, Color color, bool isCapture) const;
 
 public:
     Board();
@@ -41,9 +44,6 @@ public:
     void attach(const std::shared_ptr<BoardObserver> &observer);
     void detach(const std::shared_ptr<BoardObserver> &observer);
     bool canUndo() const;
-    bool castlingRights(Color color, bool kingside) const;
-    std::string generateMoveSan(const Move &move, PieceType piece, Color color, bool isCapture) const;
-    std::string getKey() const;
     std::string getPGN() const;
     std::string boardFEN() const;
     int repeatCount() const;
