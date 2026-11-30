@@ -276,6 +276,7 @@ void GameController::enterSetup()
         board_.clear();
         turn_ = Color::White;
     }
+    // can we pass down start color into board if custom start?
     customStart_ = false;
     state_ = GameState::Setup;
 }
