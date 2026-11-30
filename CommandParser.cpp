@@ -93,6 +93,11 @@ Command CommandParser::parseMenu(const std::string &command) const
         cmd.type = CommandType::Setup;
         return cmd;
     }
+    else if (word == "pgn")
+    {
+        cmd.type = CommandType::PGN;
+        return cmd;
+    }
 
     return cmd;
 }

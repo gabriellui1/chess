@@ -1,5 +1,5 @@
 CXX = g++
-CXXFLAGS = -std=c++20 -Wall -Wextra -g -MMD -MP
+CXXFLAGS = -std=c++20 -O2 -Wall -Wextra -g -MMD -MP
 EXEC = chess
 
 SOURCES = $(wildcard *.cpp)

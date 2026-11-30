@@ -3,46 +3,106 @@
 #include "Piece.h"
 #include "Rules.h"
 #include <algorithm>
+#include <cstdlib>
 #include <vector>
+
+namespace {
+int pieceValue(PieceType piece) {
+    if (piece == PieceType::Pawn) return 10;
+    if (piece == PieceType::Bishop) return 32;
+    if (piece == PieceType::Knight) return 31;
+    if (piece == PieceType::Rook) return 50;
+    if (piece == PieceType::King) return 40;
+    if (piece == PieceType::Queen) return 90;
+    return 0;
+}
+
+int moveScore(const Board& board, const Move& m) {
+    int score = 0;
+
+    if (m.kind == MoveKind::Promotion && !m.promoteTo.empty()) {
+        score += pieceValue(m.promoteTo[0]) * 10;
+    }
+
+    // special case for en passant
+    if (m.kind == MoveKind::EnPassant) {
+        score += pieceValue(PieceType::Pawn) * 10 - pieceValue(PieceType::Pawn) * 1;
+        return score;
+    }
+
+    const auto& target = board.at(m.to);
+    if (target != nullptr) {
+        const auto& attacker = board.at(m.from);
+        int attackedValue = pieceValue(target->getType());
+        int attackerValue = 0;
+        if (attacker != nullptr) {
+            attackerValue += pieceValue(attacker->getType());
+        }
+        score += attackedValue * 10 - attackerValue;
+    }
+
+    return score;
+}
+
+void orderMoves(const Board& board, std::vector<Move>& moves) {
+    std::sort(moves.begin(), moves.end(), [&](const Move& a, const Move& b) {
+        return moveScore(board, a) > moveScore(board, b);
+    });
+}
+}
 
 int Level4::evaluateBoard(const Board& board) const {
     int eval = 0;
-    for (int i = 0; i < 8; ++i) {
-        for (int j = 0; j < 8; ++j) {
-            Position pos = Position{i, j};
+
+    for (int r = 0; r < 8; ++r) {
+        for (int c = 0; c < 8; ++c) {
+            Position pos{r, c};
             const std::unique_ptr<Piece>& piece = board.at(pos);
+            if (piece == nullptr || piece == Board::outOfBoundsPtr_) continue;
 
-            if (piece != nullptr && piece != Board::outOfBoundsPtr_) {
-                int c = 1;
-                if (piece->getColor() == Color::Black) {
-                    c = -1;
-                }
+            bool isWhite = (piece->getColor() == Color::White);
+            int sign = isWhite ? 1 : -1;
+            PieceType type = piece->getType();
+            int advance = isWhite ? r : (7 - r);
+            eval += pieceValue(type) * 70 * sign;
 
-                if ((i == 3 || i == 4) && (j == 3 || j == 4)) {
-                    eval += 3 * c;
+            int attacks = 0;
+            int centerControl = 0;
+            for (const Position& p : piece->attackSquare(board, pos)) {
+                if (p.row < 0 || p.row >= 8 || p.col < 0 || p.col >= 8) continue;
+                attacks++;
+                if ((p.row == 3 || p.row == 4) && (p.col == 3 || p.col == 4)) {
+                    centerControl++;
                 }
-
-                std::vector<Position> attackSquares = piece->attackSquare(board, pos);
-                for (const Position& p : attackSquares) {
-                    if ((p.row == 3 || p.row == 4) && (p.col == 3 || p.col == 4)) {
-                        eval += 2 * c;
-                    }
-                    const std::unique_ptr<Piece>& attackPiece = board.at(p);
-                    if (attackPiece != nullptr && attackPiece != Board::outOfBoundsPtr_) {
-                        if (attackPiece->getColor() != piece->getColor()) {
-                            eval += 5 * c;
-                        }
-                    }
-                    eval += 1 * c;
-                }
-                eval += PIECE_VALUES.at(piece->getType()) * 20 * c;
             }
+
+            int activity = centerControl;
+            if (type == PieceType::Pawn) {
+                activity += advance * 2;
+            } else if (type == PieceType::Knight || type == PieceType::Bishop) {
+                if (advance == 0) {
+                    activity -= 5;
+                } else {
+                    activity += 10 + attacks;
+                }
+            } else if (type == PieceType::Rook) {
+                activity += attacks * 1;
+            } else if (type == PieceType::Queen) {
+                activity += attacks * 1;
+            }
+
+            eval += activity * sign;
         }
     }
+
     return eval;
 }
 
 int Level4::alphaBeta(Board& board, int depth, int alpha, int beta, Color currentColor) const {
+    if (rules_.isFiftyMoves(board) || rules_.isThreefoldRepetition(board)) {
+        return 0;
+    }
+
     if (depth == 0) {
         return evaluateBoard(board);
     }
@@ -54,12 +114,8 @@ int Level4::alphaBeta(Board& board, int depth, int alpha, int beta, Color curren
         }
         return 0;
     }
-    if (rules_.isThreefoldRepetition(board)) {
-        return 0;
-    }
-    if (rules_.isFiftyMoves(board)) {
-        return 0;
-    }
+
+    orderMoves(board, legals);
 
     if (currentColor == Color::White) {
         int bestScore = -99999;
@@ -99,14 +155,17 @@ std::vector<Move> Level4::choose(const Command& cmd, const Board& board, const s
     Board& mutableBoard = const_cast<Board&>(board);
     Color color = getColor();
 
-    int depth = 3;
+    std::vector<Move> orderedMoves = legal;
+    orderMoves(mutableBoard, orderedMoves);
+
+    int depth = 4;
     int alpha = -99999;
     int beta = 99999;
-    Move bestMove = legal[0];
+    Move bestMove = orderedMoves[0];
 
     if (color == Color::White) {
         int bestScore = -99999;
-        for (const Move& m : legal) {
+        for (const Move& m : orderedMoves) {
             mutableBoard.applyTrial(m);
             int score = alphaBeta(mutableBoard, depth - 1, alpha, beta, !color);
             mutableBoard.undoTrial();
@@ -119,7 +178,7 @@ std::vector<Move> Level4::choose(const Command& cmd, const Board& board, const s
         }
     } else {
         int bestScore = 99999;
-        for (const Move& m : legal) {
+        for (const Move& m : orderedMoves) {
             mutableBoard.applyTrial(m);
             int score = alphaBeta(mutableBoard, depth - 1, alpha, beta, !color);
             mutableBoard.undoTrial();

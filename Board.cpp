@@ -227,15 +227,16 @@ void Board::undoTrial()
 
 std::vector<Position> Board::kingSquares(Color color) const
 {
-    std::vector<Position> kingPos = std::vector<Position>();
-    for (int row = 0; row < 8; row++)
+    std::vector<Position> kingPos;
+    kingPos.reserve(1);
+    for (int row = 0; row < 8; ++row)
     {
-        for (int col = 0; col < 8; col++)
+        for (int col = 0; col < 8; ++col)
         {
-            Position pos{row, col};
-            if (at(pos) != nullptr && at(pos) != Board::outOfBoundsPtr_ && at(pos)->getType() == PieceType::King && at(pos)->getColor() == color)
+            const Piece *p = squares_[row][col].get();
+            if (p != nullptr && p->getType() == PieceType::King && p->getColor() == color)
             {
-                kingPos.push_back(pos);
+                kingPos.push_back(Position{row, col});
             }
         }
     }
@@ -336,8 +337,7 @@ void Board::undoMove()
     if (history_.empty())
         return;
 
-    UndoRecord undo = std::move(history_.back());
-    history_.pop_back();
+    UndoRecord &undo = history_.back();
 
     if (undo.move.kind == MoveKind::Promotion)
     {
@@ -363,6 +363,8 @@ void Board::undoMove()
 
     squares_[undo.capturedAt.row][undo.capturedAt.col] = std::move(undo.captured);
     squares_[undo.move.from.row][undo.move.from.col]->setMoved(undo.previouslyMoved);
+
+    history_.pop_back();
 }
 
 void Board::emptySquares()
@@ -447,6 +449,7 @@ std::string Board::getPGN() const
 std::string Board::getKey() const
 {
     std::string fen;
+    fen.reserve(72);
     for (int i = 7; i >= 0; --i)
     {
         int empty = 0;
