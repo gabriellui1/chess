@@ -42,6 +42,7 @@ private:
     void printFinalScore();
     void undoMove();
     void showPGN();
+    void showFEN();
 public:
     GameController(std::shared_ptr<TextView> view);
     void run();

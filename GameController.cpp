@@ -124,6 +124,9 @@ void GameController::execute(const Command &cmd)
     case CommandType::PGN:
         showPGN();
         break;
+    case CommandType::FEN:
+        showFEN();
+        break;
     default:
         break;
     }
@@ -142,6 +145,20 @@ void GameController::showPGN()
     else
     {
         view_->pushMessages(pgn);
+    }
+}
+
+void GameController::showFEN()
+{
+    view_->clearMessages();
+    std::string fen = board_.boardFEN();
+    if (fen.empty())
+    {
+        view_->pushMessages("Unable to get FEN");
+    }
+    else
+    {
+        view_->pushMessages(fen);
     }
 }
 
@@ -259,6 +276,7 @@ void GameController::enterSetup()
         board_.clear();
         turn_ = Color::White;
     }
+    // can we pass down start color into board if custom start?
     customStart_ = false;
     state_ = GameState::Setup;
 }
