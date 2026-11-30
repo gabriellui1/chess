@@ -87,7 +87,8 @@ enum class CommandType
     LoadStart,
     Help,
     Quit,
-    PGN
+    PGN,
+    FEN,
 };
 
 enum class PlayerType

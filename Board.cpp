@@ -427,11 +427,7 @@ std::string Board::getPGN() const
         {
             pgn += ' ';
         }
-        else if (i == 0 && r.movedColor == Color::Black)
-        {
-            pgn += "1. ... ";
-        }
-        else if (r.movedColor == Color::White)
+        if (r.movedColor == Color::White)
         {
             pgn += std::to_string(count) + ". ";
         }

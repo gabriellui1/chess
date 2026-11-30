@@ -168,6 +168,11 @@ Command CommandParser::parseGame(const std::string &command) const
         cmd.type = CommandType::PGN;
         return cmd;
     }
+    if (word == "fen")
+    {
+        cmd.type = CommandType::FEN;
+        return cmd;
+    }
 
     return cmd;
 }
