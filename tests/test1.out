@@ -25,231 +25,250 @@ quit
     exits chess
 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4♟＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4 ♟_ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from a2 to a4
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿♙＿＿＿＿＿＿
-4♟＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _♙_ _ _ 
+4 ♟_ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from b7 to b5
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿♟＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _♟_ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from a4 to b5
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7＿＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5♙♟＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 _ ♙♙♙♙♙♙
+6  _ _ _ _
+5 ♙♟_ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from a7 to a5
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7＿＿♙♙♙♙♙♙
-6♟＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 _ ♙♙♙♙♙♙
+6 ♟_ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from b5 to a6
 You are currently in Game state: 
 
-8＿♘♗♕♔♗♘♖
-7♖＿♙♙♙♙♙♙
-6♟＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8  ♘♗♕♔♗♘♖
+7 ♖ ♙♙♙♙♙♙
+6 ♟_ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Rook from a8 to a7
 You are currently in Game state: 
 
-8＿♘♗♕♔♗♘♖
-7♖＿♙♙♙♙♙♙
-6♟＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿♟
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8  ♘♗♕♔♗♘♖
+7 ♖ ♙♙♙♙♙♙
+6 ♟_ _ _ _
+5 _ _ _ _ 
+4  _ _ _ ♟
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from h2 to h4
 You are currently in Game state: 
 
-8＿♘♗♕♔♗♘♖
-7＿♖♙♙♙♙♙♙
-6♟＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿♟
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8  ♘♗♕♔♗♘♖
+7 _♖♙♙♙♙♙♙
+6 ♟_ _ _ _
+5 _ _ _ _ 
+4  _ _ _ ♟
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Rook from a7 to b7
 You are currently in Game state: 
 
-8＿♘♗♕♔♗♘♖
-7♟♖♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿♟
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8  ♘♗♕♔♗♘♖
+7 ♟♖♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ ♟
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from a6 to a7
 You are currently in Game state: 
 
-8＿♘♗♕♔♗♘♖
-7♟♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿♙＿
-4＿＿＿＿＿＿＿♟
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8  ♘♗♕♔♗♘♖
+7 ♟♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ ♙ 
+4  _ _ _ ♟
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from g7 to g5
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿♙＿
-4＿＿＿＿＿＿＿♟
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ ♙ 
+4  _ _ _ ♟
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Queen from a7 to a8
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿♙
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ ♙
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟_
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from g5 to h4
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿♟♙
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟＿＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _♟♙
+3 _ _ _ _ 
+2  ♟♟♟♟♟ _
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from g2 to g4
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿♙＿
-2＿♟♟♟♟♟＿＿
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ ♙ 
+2  ♟♟♟♟♟ _
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from h4 to g3
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿♙♞
-2＿♟♟♟♟♟＿＿
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ ♙♞
+2  ♟♟♟♟♟ _
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved White Knight from g1 to h3
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿♞
-2＿♟♟♟♟♟♙＿
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _♞
+2  ♟♟♟♟♟♙_
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved Black Pawn from g3 to g2
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿♞＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♙＿
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ ♞ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♙_
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved White Knight from h3 to g5
 You are currently in Game state: 
 
-8♛♘♗♕♔♗♘♖
-7＿♖♙♙♙♙＿♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿♞＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟＿＿
-1♜♞♝♛♚♝♕♜
- abcdefgh
+8 ♛♘♗♕♔♗♘♖
+7 _♖♙♙♙♙_♙
+6  _ _ _ _
+5 _ _ _ ♞ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟ _
+1 ♜♞♝♛♚♝♕♜
+
+  abcdefgh
 Moved Black Queen from g2 to g1
 You are currently in Game state: 
 White resigns. Black wins!

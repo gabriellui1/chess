@@ -25,111 +25,120 @@ quit
     exits chess
 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿♞＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _♞_ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved White Knight from g1 to f3
 You are currently in Game state: 
 
-8♖♘♗♕♔♗＿♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿♘＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿♞＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♖♘♗♕♔♗ ♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ ♘ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _♞_ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved Black Knight from g8 to f6
 You are currently in Game state: 
 
-8♖♘♗♕♔♗＿♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿♘＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗ ♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ ♘ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Knight from f3 to g1
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Knight from f6 to g8
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿♞＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _♞_ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved White Knight from g1 to f3
 You are currently in Game state: 
 
-8♖♘♗♕♔♗＿♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿♘＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿♞＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝＿♜
- abcdefgh
+8 ♖♘♗♕♔♗ ♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ ♘ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _♞_ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝_♜
+
+  abcdefgh
 Moved Black Knight from g8 to f6
 You are currently in Game state: 
 
-8♖♘♗♕♔♗＿♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿♘＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗ ♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ ♘ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Knight from f3 to g1
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Knight from f6 to g8
 Threefold repetition.
 You are currently in Menu state: 

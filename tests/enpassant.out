@@ -25,75 +25,81 @@ quit
     exits chess
 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4♟＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4 ♟_ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from a2 to a4
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿♙＿＿＿＿＿＿
-4♟＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _♙_ _ _ 
+4 ♟_ _ _ _
+3 _ _ _ _ 
+2  ♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from b7 to b5
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿♙＿＿＿＿＿＿
-4♟＿♟＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟＿♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _♙_ _ _ 
+4 ♟_♟_ _ _
+3 _ _ _ _ 
+2  ♟ ♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from c2 to c4
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4♟♙♟＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟＿♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4 ♟♙♟_ _ _
+3 _ _ _ _ 
+2  ♟ ♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from b5 to b4
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿♟＿＿＿＿＿
-4♟♙＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟＿♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙♙♙♙♙♙
+6  _ _ _ _
+5 _ ♟ _ _ 
+4 ♟♙ _ _ _
+3 _ _ _ _ 
+2  ♟ ♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from c4 to c5
 You are currently in Game state: 
 Illegal move!
@@ -101,15 +107,16 @@ You are currently in Game state:
 Illegal move!
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙＿♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿♟♙＿＿＿＿
-4♟♙＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟＿♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙ ♙♙♙♙
+6  _ _ _ _
+5 _ ♟♙_ _ 
+4 ♟♙ _ _ _
+3 _ _ _ _ 
+2  ♟ ♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved Black Pawn from d7 to d5
 You are currently in Game state: 
 Illegal move!
@@ -117,15 +124,16 @@ You are currently in Game state:
 Illegal move!
 You are currently in Game state: 
 
-8♖♘♗♕♔♗♘♖
-7♙＿♙＿♙♙♙♙
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4♟♙＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿♟＿♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙ ♙ ♙♙♙♙
+6  _ ♟ _ _
+5 _ _ _ _ 
+4 ♟♙ _ _ _
+3 _ _ _ _ 
+2  ♟ ♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Moved White Pawn from c5 to d6
 You are currently in Game state: 
 Final Score:

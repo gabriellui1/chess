@@ -25,75 +25,81 @@ quit
     exits chess
 
 
-8＿＿＿＿＿＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _ _ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Place Black King at e8
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White King at e1
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place Black Pawn at e7
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White Pawn at d6
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿♜＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _♜_ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White Rook at e2
 You are currently in Setup state: 
 Set turn
@@ -101,27 +107,29 @@ You are currently in Setup state:
 Exited setup mode and saved board!
 You are currently in Menu state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿♜＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _♜_ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿♟♙＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿♜＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ _ _ 
+6  _ ♟♙_ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _♜_ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Moved Black Pawn from e7 to e6
 You are currently in Game state: 
 White resigns. Black wins!
@@ -129,75 +137,81 @@ You are currently in Menu state:
 Invalid command ""
 You are currently in Menu state: 
 
-8＿＿＿＿＿＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _ _ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Place Black King at e8
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White King at e1
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place Black Pawn at e7
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White Pawn at d6
 You are currently in Setup state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿♜＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _♜_ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Place White Rook at e2
 You are currently in Setup state: 
 Set turn
@@ -205,15 +219,16 @@ You are currently in Setup state:
 Exited setup mode and saved board!
 You are currently in Menu state: 
 
-8＿＿＿＿♔＿＿＿
-7＿＿＿＿♙＿＿＿
-6＿＿＿♟＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿♜＿＿＿
-1＿＿＿＿♚＿＿＿
- abcdefgh
+8  _ _♔_ _
+7 _ _ ♙ _ 
+6  _ ♟ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _♜_ _
+1 _ _ ♚ _ 
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 Illegal move!
