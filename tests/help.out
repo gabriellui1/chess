@@ -134,6 +134,12 @@ move <source> <destination> <promoting-piece>
 undo(if enabled)
     reverts the last move, allowing a player to try a different line
 
+pgn
+    displays the move history of the current game in Portable Game Notation (PGN)
+
+fen
+    displays the current board position in Forsyth-Edwards Notation (FEN)
+
 resign
     forfeits the game as the current player and hands the win over to the opponent
 

@@ -15,13 +15,13 @@
 using namespace std;
 
 GameController::GameController(std::shared_ptr<TextView> view)
-    : view_(std::move(view)),
-      state_(GameState::Menu),
-      rules_({}),
+    : rules_({}),
+      view_(std::move(view)),
       turn_(Color::White),
+      state_(GameState::Menu),
       customStart_(false),
-      undoEnabled_(false),
-      exit_(false)
+      exit_(false),
+      undoEnabled_(false)
 {
     board_.attach(view_);
 }
@@ -216,6 +216,8 @@ void GameController::playMove(const Command &cmd)
         view_->pushMessages("Draw by fifty moves rule");
         scores_.addDraw();
         state_ = GameState::Menu;
+        break;
+    case GameStatus::Ongoing:
         break;
     }
 }
