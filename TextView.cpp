@@ -26,15 +26,17 @@ void TextView::drawBetterBoard(const Board &board)
     out_ << std::endl;
     for (int row = 7; row >= 0; row--)
     {
-        out_ << row + 1;
+        out_ << row + 1 << " ";
         for (int col = 0; col <= 7; col++)
         {
             Position pos{row, col};
-            out_ << ((board.at(pos) == nullptr) ? "＿" : chessSymbolFor(*board.at(pos)));
+            out_ << ((board.at(pos) == nullptr) ? ((row + col) % 2 == 0 ? "_" : " ") : chessSymbolFor(*board.at(pos)));
+            // out_ << ((board.at(pos) == nullptr) ? "＿" : chessSymbolFor(*board.at(pos)));
         }
         out_ << std::endl;
     }
-    out_ << " abcdefgh" << std::endl;
+    out_ << std::endl
+         << "  abcdefgh" << std::endl;
 }
 
 void TextView::onBoardChanged(const Board &board)
