@@ -22,7 +22,7 @@ move <source> <destination> <promoting-piece>
 
     ex. "move a7 b8 B"
 
-undo
+undo (if enabled)
     reverts the last move, allowing a player to try a different line
 
 resign
