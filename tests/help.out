@@ -25,15 +25,16 @@ quit
     exits chess
 
 
-8＿＿＿＿＿＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _ _ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
 List of commands while in setup mode:
@@ -82,29 +83,31 @@ quit
 
 You are currently in Setup state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Loading starting board
 You are currently in Setup state: 
 Exited setup mode and saved board!
 You are currently in Menu state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Starting new game
 You are currently in Game state: 
 List of available commands while playing a game:
@@ -180,27 +183,29 @@ quit
 
 You are currently in Menu state: 
 
-8＿＿＿＿＿＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _ _ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Entered setup mode.
 You are currently in Setup state: 
 
-8♖♘♗♕♔♗♘♖
-7♙♙♙♙♙♙♙♙
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2♟♟♟♟♟♟♟♟
-1♜♞♝♛♚♝♞♜
- abcdefgh
+8 ♖♘♗♕♔♗♘♖
+7 ♙♙♙♙♙♙♙♙
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2 ♟♟♟♟♟♟♟♟
+1 ♜♞♝♛♚♝♞♜
+
+  abcdefgh
 Loading starting board
 You are currently in Setup state: 
 Exited setup mode and saved board!
@@ -208,15 +213,16 @@ You are currently in Menu state:
 Entered setup mode.
 You are currently in Setup state: 
 
-8＿＿＿＿＿＿＿＿
-7＿＿＿＿＿＿＿＿
-6＿＿＿＿＿＿＿＿
-5＿＿＿＿＿＿＿＿
-4＿＿＿＿＿＿＿＿
-3＿＿＿＿＿＿＿＿
-2＿＿＿＿＿＿＿＿
-1＿＿＿＿＿＿＿＿
- abcdefgh
+8  _ _ _ _
+7 _ _ _ _ 
+6  _ _ _ _
+5 _ _ _ _ 
+4  _ _ _ _
+3 _ _ _ _ 
+2  _ _ _ _
+1 _ _ _ _ 
+
+  abcdefgh
 Clearing board
 You are currently in Setup state: 
 White needs exactly one king.
