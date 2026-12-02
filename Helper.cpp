@@ -33,8 +33,9 @@ bool isSquareValid(const Position square)
 // convert square to string
 std::string squareToString(const Position square)
 {
-    std::string files = "abcdefgh";
-    return {files[square.col], ('1' + square.row)};
+    char file = static_cast<char>('a' + square.col);
+    char rank = static_cast<char>('1' + square.row);
+    return {file, rank};
 }
 
 // finds first index of char in string, -1 if not found
@@ -128,13 +129,14 @@ std::string stateToString(const GameState state_)
         return "Game";
     if (state_ == GameState::Setup)
         return "Setup";
+    return "";
 }
 // assumes you have already validated
 PieceType charToPiece(const char c)
 {
     std::vector<PieceType> pieces({PieceType::Queen, PieceType::Rook, PieceType::Bishop, PieceType::Knight, PieceType::Pawn, PieceType::King});
     int index = findCharIndex("qrbnpk", toLower(c));
-    return pieces[index];
+    return pieces.at(index);
 }
 
 // assumes you have already validated

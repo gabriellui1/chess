@@ -7,6 +7,7 @@ bool Human::isHuman() const
 
 std::vector<Move> Human::choose(const Command &cmd, const Board &board, const std::vector<Move> &legal)
 {
+    (void)board;
     for (Move move : legal)
     {
         if (move.from == cmd.from && move.to == cmd.to && (move.promoteTo.empty() || move.promoteTo[0] == cmd.piece))
